@@ -123,8 +123,6 @@ int app_main(api_t *api) {
 | `RX` | приём файлов от ПК |
 
 В оболочке есть и встроенные игры: команда `GAMES` (SOUP1 «COOK IT», SOUP2 «CATCH IT», SOUP3 «STIR IT», SOUP4 «SERVE IT»).
-<img width="2560" height="1920" alt="photo_2026-12-30_00-20-54" src="https://github.com/user-attachments/assets/2205f07e-fefa-4db1-9eba-aab40aebc39d" />
-<img width="2560" height="1920" alt="photo_2026-12-30_00-20-18" src="https://github.com/user-attachments/assets/3eec79d3-5f17-4ea0-8e75-048318a0f6ed" />
 
 ## Язык SibC
 
