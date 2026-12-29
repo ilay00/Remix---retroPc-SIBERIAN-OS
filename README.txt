@@ -1,5 +1,3 @@
-# Siberian OS v0.3 (промежуточная версия)
-
 Siberian OS это маленькая операционная система в духе Commodore 64 и Amiga 500 для платы **Lichee RV Dock (Allwinner D1, RISC-V)**.
 Видеокартой, клавиатурой и мостом к ПК служит плата **ESP32**. Программы пишутся на языке Си: на ПК (gcc) или прямо на плате встроенным компилятором **SibC** (`CC.BIN`).
 
@@ -49,14 +47,19 @@ Siberian OS это маленькая операционная система в
 ## Прошивка (в таком порядке)
 
 1. **ESP32.** Arduino IDE, плата *ESP32 Dev Module*, библиотека **FabGL**, скетч `esp32/siberian_esp32.ino`. Файл `gfx_engine.h` кладётся рядом со скетчем.
+<img width="2560" height="1920" alt="photo_2026-12-30_00-21-14" src="https://github.com/user-attachments/assets/577a8412-f9dd-4178-a261-1729bd8cb453" />
+
+
 2. **Ядро.** Исходники лежат в `kernel/`. Ядро это bare-metal программа D1: при старте оно читает с карты FAT32 файл `BOOT.BIN` и передаёт ему управление. 
 3. **Оболочка.** В каталоге `payload/` выполнить `make`, файл `payload.bin` скопировать в корень карты FAT32 под именем **`BOOT.BIN`**.
+<img width="2560" height="1920" alt="photo_2026-12-30_00-21-07" src="https://github.com/user-attachments/assets/90021999-101a-4035-9ac3-90589b4d1fc5" />
 
 Готовые `BOOT.BIN` и программы лежат в папке **`SD_card/`**: скопируй их в корень карты.
 
 ## Первое включение
 
 Включи ESP32, затем D1. На экране появятся шапка `**** SIBERIAN OS V0.3 ****` и приглашение `READY.`
+<img width="2560" height="1920" alt="photo_2026-12-30_00-21-00" src="https://github.com/user-attachments/assets/94306584-df62-47ac-80ac-e122dbe06b9f" />
 
 Сразу проверь запись на карту командой **`SDTEST`** (должно ответить `OK`).
 Клавиши (их обрабатывает ESP32): **F1** помощь, **F2** сведения о системе, **F5** фон, **F6** шрифт, **F7** видеорежим, **F8** смена палитры цветов под ретро-стиль Commodore 64. Выбор F5, F6, F7 и F8 запоминается.
@@ -121,6 +124,8 @@ int app_main(api_t *api) {
 | `RX` | приём файлов от ПК |
 
 В оболочке есть и встроенные игры: команда `GAMES` (SOUP1 «COOK IT», SOUP2 «CATCH IT», SOUP3 «STIR IT», SOUP4 «SERVE IT»).
+<img width="2560" height="1920" alt="photo_2026-12-30_00-20-54" src="https://github.com/user-attachments/assets/2205f07e-fefa-4db1-9eba-aab40aebc39d" />
+<img width="2560" height="1920" alt="photo_2026-12-30_00-20-18" src="https://github.com/user-attachments/assets/3eec79d3-5f17-4ea0-8e75-048318a0f6ed" />
 
 ## Язык SibC
 
