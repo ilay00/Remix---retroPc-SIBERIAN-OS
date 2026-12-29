@@ -1,0 +1,2 @@
+ 
+python3 sibemu.py CC.BIN "STRUCTST.C STRUCTST.BIN" && python3 sibemu.py fs/STRUCTST.BIN

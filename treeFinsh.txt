@@ -1,0 +1,698 @@
+[4.0K]  .
+|-- [4.0K]  apps
+|   |-- [ 565]  app.ld
+|   |-- [ 12K]  edit.bin
+|   |-- [ 27K]  edit.c
+|   |-- [2.3K]  GFXDEMO.BIN
+|   |-- [1.5K]  GFXDEMO.C
+|   |-- [ 17K]  hex.c
+|   |-- [ 40K]  IMGVIEW.BIN
+|   |-- [7.5K]  IMGVIEW.C
+|   |-- [2.3K]  KNB.C
+|   |-- [ 926]  Makefile
+|   |-- [ 48K]  MAPED.BIN
+|   |-- [ 11K]  MAPED.C
+|   |-- [ 53K]  PNG2SIB.BIN
+|   |-- [ 11K]  PNG2SIB.C
+|   |-- [ 49K]  RACE.BIN
+|   |-- [ 10K]  RACE.C
+|   |-- [5.0K]  rx.bin
+|   |-- [ 13K]  rx.c
+|   |-- [8.5K]  siberian_api.h
+|   |-- [ 20K]  SIBGFX8C.H
+|   |-- [ 20K]  sibgfx8.h
+|   |-- [ 11K]  SIBPNG.H
+|   |-- [ 14K]  sibsend.py
+|   |-- [ 56K]  SPRITED.BIN
+|   |-- [ 12K]  SPRITED.C
+|   |-- [ 516]  stars.bin
+|   |-- [1.1K]  stars.c
+|   |-- [1.0K]  start.S
+|   |-- [2.7K]  STR.H
+|   |-- [2.7K]  TRACKS.AT8
+|   |-- [5.4K]  TRACKS.MP8
+|   |-- [ 298]  TRACK.SPR
+|   |-- [ 264]  TRACK.TL8
+|   `-- [4.7K]  TYPE.H
+|-- [4.0K]  cc
+|   |-- [ 565]  app.ld
+|   |-- [ 483]  h.c
+|   |-- [ 22K]  lex.c
+|   |-- [2.2K]  sibc.h
+|   |-- [8.5K]  siberian_api.h
+|   |-- [4.0K]  src
+|   |   |-- [ 565]  app.ld
+|   |   |-- [ 75K]  cc
+|   |   |-- [ 40K]  CC.BIN
+|   |   |-- [ 52K]  CC.ELF
+|   |   |-- [903K]  cc-san
+|   |   |-- [ 26K]  expr.c
+|   |   |-- [4.0K]  freestanding
+|   |   |   |-- [  75]  readme.txt
+|   |   |   `-- [ 308]  string.h
+|   |   |-- [4.0K]  fs
+|   |   |   |-- [2.3K]  GFXDEMO.BIN
+|   |   |   |-- [1.5K]  GFXDEMO.C
+|   |   |   |-- [ 40K]  IMGVIEW.BIN
+|   |   |   |-- [7.5K]  IMGVIEW.C
+|   |   |   |-- [ 48K]  MAPED.BIN
+|   |   |   |-- [ 11K]  MAPED.C
+|   |   |   |-- [ 53K]  PNG2SIB.BIN
+|   |   |   |-- [ 11K]  PNG2SIB.C
+|   |   |   |-- [ 49K]  RACE.BIN
+|   |   |   |-- [ 10K]  RACE.C
+|   |   |   |-- [  60]  SCORES.DAT
+|   |   |   |-- [6.7K]  SDGAME.BIN
+|   |   |   |-- [2.6K]  SDGAME.C
+|   |   |   |-- [ 20K]  SIBGFX8C.H
+|   |   |   |-- [ 11K]  SIBPNG.H
+|   |   |   |-- [ 56K]  SPRITED.BIN
+|   |   |   |-- [ 12K]  SPRITED.C
+|   |   |   |-- [6.3K]  STRUCTST.BIN
+|   |   |   |-- [2.1K]  STRUCTST.C
+|   |   |   |-- [ 28K]  SYSBENCH.BIN
+|   |   |   |-- [3.1K]  SYSBENCH.C
+|   |   |   |-- [ 192]  T01.BIN
+|   |   |   |-- [ 235]  T01.C
+|   |   |   |-- [3.9K]  T02.BIN
+|   |   |   |-- [1.7K]  T02.C
+|   |   |   |-- [3.1K]  T03.BIN
+|   |   |   |-- [1.3K]  T03.C
+|   |   |   |-- [5.5K]  T04.BIN
+|   |   |   |-- [2.3K]  T04.C
+|   |   |   |-- [3.9K]  T05.BIN
+|   |   |   |-- [1.4K]  T05.C
+|   |   |   |-- [ 890]  T06.C
+|   |   |   |-- [1.9K]  T07.BIN
+|   |   |   |-- [1.2K]  T07.C
+|   |   |   |-- [2.3K]  T08.BIN
+|   |   |   |-- [1.2K]  T08.C
+|   |   |   |-- [ 664]  T09.BIN
+|   |   |   |-- [ 372]  T09.C
+|   |   |   |-- [  12]  TEST.AT8
+|   |   |   |-- [  16]  TEST.MP8
+|   |   |   |-- [  96]  TEST.PNG
+|   |   |   |-- [ 142]  TEST.SPR
+|   |   |   |-- [ 136]  TEST.TL8
+|   |   |   |-- [2.7K]  TRACKS.AT8
+|   |   |   |-- [5.4K]  TRACKS.MP8
+|   |   |   |-- [ 298]  TRACK.SPR
+|   |   |   |-- [ 264]  TRACK.TL8
+|   |   |   |-- [4.7K]  TYPE.H
+|   |   |   `-- [2.8K]  TYPEN.H
+|   |   |-- [1.9K]  io_host.c
+|   |   |-- [3.0K]  io_sib.c
+|   |   |-- [ 22K]  lex.c
+|   |   |-- [4.8K]  main.c
+|   |   |-- [1.3K]  Makefile
+|   |   |-- [ 18K]  rv64.c
+|   |   |-- [ 12K]  sibc_cc.h
+|   |   |-- [6.0K]  sibemu.py
+|   |   |-- [8.5K]  siberian_api.h
+|   |   |-- [ 20K]  sibgfx8.h
+|   |   |-- [ 14K]  sibsend.py
+|   |   |-- [1.0K]  start.S
+|   |   |-- [ 35K]  stmt.c
+|   |   |-- [2.7K]  STR.H
+|   |   |-- [2.9K]  STRUCTST.C
+|   |   |-- [ 192]  T01.bin
+|   |   |-- [3.9K]  T02.bin
+|   |   |-- [3.1K]  T03.bin
+|   |   |-- [5.5K]  T04.bin
+|   |   |-- [3.9K]  T05.bin
+|   |   |-- [1.9K]  T07.bin
+|   |   |-- [2.3K]  T08.bin
+|   |   |-- [ 664]  T09.bin
+|   |   |-- [4.0K]  tests
+|   |   |   |-- [3.5K]  animdemo.bin
+|   |   |   |-- [ 10K]  animdemo.c
+|   |   |   |-- [ 50K]  ft.txt
+|   |   |   |-- [ 14K]  sibsend.py
+|   |   |   |-- [ 184]  T01FIX.BIN
+|   |   |   |-- [ 235]  t01hel.c
+|   |   |   |-- [1.7K]  t02_ar.c
+|   |   |   |-- [1.3K]  t03_con.c
+|   |   |   |-- [2.3K]  t04_dat.c
+|   |   |   |-- [1.4K]  t05_rec.c
+|   |   |   |-- [ 890]  t06_err.c
+|   |   |   `-- [1.2K]  t07_app.c
+|   |   |-- [5.9K]  type.c
+|   |   `-- [  90]  Текстовый файл (5).txt
+|   |-- [1.0K]  start.S
+|   `-- [4.0K]  tests
+|       |-- [ 235]  t01_hello.c
+|       |-- [1.7K]  t02_arith.c
+|       |-- [1.3K]  t03_control.c
+|       |-- [2.3K]  t04_data.c
+|       |-- [1.4K]  t05_recursion.c
+|       |-- [ 890]  t06_errors.c
+|       `-- [1.2K]  t07_app.c
+|-- [4.0K]  doc
+|   |-- [ 80K]  C_compilSBR_OS.pdf
+|   |-- [ 82K]  Maped.pdf
+|   |-- [ 71K]  PNG2SIB&IMGVIEW.pdf
+|   |-- [ 76K]  Sprited.pdf
+|   `-- [ 74K]  TYPE.H && STR.H.pdf
+|-- [4.0K]  esp32
+|   |-- [ 41K]  gfx_engine.h
+|   `-- [ 55K]  siberian_esp32.ino
+|-- [4.0K]  exs
+|   |-- [4.6K]  animdemo.bin
+|   |-- [ 10K]  animdemo.c
+|   |-- [5.4K]  bgview.bin
+|   |-- [8.7K]  bgview.c
+|   |-- [ 960]  hello.bin
+|   |-- [1.1K]  hello.c
+|   |-- [ 365]  IOTEST.C
+|   |-- [1.2K]  JUKEBOX.C
+|   |-- [4.3K]  lvldemo.bin
+|   |-- [8.3K]  lvldemo.c
+|   |-- [ 18K]  parallax.bin
+|   |-- [ 21K]  parallax.c
+|   |-- [9.4K]  parlvl.bin
+|   |-- [ 17K]  parlvl.c
+|   |-- [3.3K]  PATH.C
+|   |-- [ 12K]  sprdemo.bin
+|   |-- [ 15K]  sprdemo.c
+|   |-- [3.5K]  sprview.bin
+|   |-- [5.5K]  sprview.c
+|   |-- [1.1K]  stars.c
+|   |-- [2.6K]  STRDEMO.C
+|   |-- [1.9K]  tictac.c
+|   |-- [9.0K]  tiles.bin
+|   |-- [ 24K]  tiles.c
+|   |-- [1.7K]  tview.bin
+|   |-- [4.1K]  tview.c
+|   |-- [4.0K]  урок1отClaude
+|   |   |-- [4.7K]  CHEATSHEET.txt
+|   |   |-- [ 11K]  h.xcf
+|   |   |-- [3.5K]  lvldemo.bin
+|   |   |-- [4.2K]  moon.xcf
+|   |   |-- [376K]  Tab 1.pdf
+|   |   |-- [1.5K]  t.xcf
+|   |   |-- [4.0K]  дополнения
+|   |   |   |-- [3.5K]  FORMULAS.txt
+|   |   |   |-- [4.3K]  lvldemo.bin
+|   |   |   |-- [8.3K]  lvldemo.c
+|   |   |   |-- [ 16K]  parlvl.c
+|   |   |   |-- [4.0K]  parlvl_demo
+|   |   |   |   |-- [1.8K]  GROUND.MP8
+|   |   |   |   |-- [1.0K]  GROUND.TL8
+|   |   |   |   |-- [ 206]  HERO.SPR
+|   |   |   |   |-- [1.3K]  HILLS.MP8
+|   |   |   |   |-- [3.8K]  HILLS.TL8
+|   |   |   |   |-- [8.6K]  parlvl.bin
+|   |   |   |   |-- [ 349]  README.txt
+|   |   |   |   |-- [ 14K]  sibsend.py
+|   |   |   |   |-- [1.7K]  SKY.MP8
+|   |   |   |   `-- [ 680]  SKY.TL8
+|   |   |   |-- [8.7K]  parlvl_demo.zip
+|   |   |   |-- [ 29K]  png2spr.py
+|   |   |   `-- [8.1K]  Новый текстовый документ.txt
+|   |   |-- [4.0K]  Новая папка
+|   |   |   |-- [1.2K]  SKY.MP8
+|   |   |   `-- [ 680]  SKY.TL8
+|   |   |-- [4.0K]  пример1
+|   |   |   |-- [5.4K]  collectiA.png
+|   |   |   |-- [8.4K]  collectiB.png
+|   |   |   |-- [4.7K]  collecti.png
+|   |   |   |-- [ 270]  HEROB.SPR
+|   |   |   |-- [ 373]  HERO.H
+|   |   |   |-- [ 424]  hero_p.png
+|   |   |   |-- [ 270]  HEROSA.SPR
+|   |   |   |-- [ 383]  HEROS.H
+|   |   |   |-- [ 270]  HERO.SPR
+|   |   |   |-- [ 270]  HEROS.SPR
+|   |   |   |-- [6.8K]  mksky.py
+|   |   |   |-- [9.1K]  moon.png
+|   |   |   |-- [9.8K]  moonV.png
+|   |   |   |-- [255K]  moonV.xcf
+|   |   |   |-- [ 12K]  moonVz.png
+|   |   |   |-- [2.8K]  NAME.MP8
+|   |   |   |-- [ 18K]  NAME.TL8
+|   |   |   |-- [ 24K]  png2bg.py
+|   |   |   |-- [ 25K]  png2spr.py
+|   |   |   |-- [ 34K]  png2tiles.py
+|   |   |   |-- [ 26K]  png2tiles.pyN
+|   |   |   |-- [ 14K]  sibsend.py
+|   |   |   |-- [2.5K]  SKY.MP8
+|   |   |   |-- [ 752]  SKY.png
+|   |   |   |-- [1.7K]  SKY_prev.png
+|   |   |   |-- [2.5K]  SKYS.MP8
+|   |   |   |-- [1.3K]  SKYS.png
+|   |   |   |-- [2.2K]  SKYS_prev.png
+|   |   |   |-- [ 680]  SKYS.TL8
+|   |   |   |-- [ 392]  SKY.TL8
+|   |   |   `-- [   2]  Текстовый файл.txt
+|   |   |-- [4.0K]  пример2
+|   |   |   |-- [ 565]  app.ld
+|   |   |   |-- [9.1K]  demo.png
+|   |   |   |-- [9.9K]  EXS1.MP8
+|   |   |   |-- [1.4K]  EXS1.TL8
+|   |   |   |-- [5.9K]  EXS.MP8
+|   |   |   |-- [2.7K]  exs.png
+|   |   |   |-- [ 22K]  EXS.TL8
+|   |   |   |-- [ 142]  GH16.SPR
+|   |   |   |-- [3.9K]  lvldemo.bin
+|   |   |   |-- [3.8K]  lvldemo.binN
+|   |   |   |-- [8.3K]  lvldemo.c
+|   |   |   |-- [6.3K]  lvldemo.cN
+|   |   |   |-- [6.9K]  lvldemo.cS
+|   |   |   |-- [5.3K]  lvldemo.cТ
+|   |   |   |-- [ 802]  Makefile
+|   |   |   |-- [6.8K]  mksky.py
+|   |   |   |-- [ 27K]  png2bg.py
+|   |   |   |-- [ 24K]  png2bg.pyN
+|   |   |   |-- [ 29K]  png2spr.py
+|   |   |   |-- [ 34K]  png2tiles.py
+|   |   |   |-- [8.5K]  siberian_api.h
+|   |   |   |-- [ 20K]  sibgfx8.h
+|   |   |   |-- [ 14K]  sibsend.py
+|   |   |   |-- [2.2K]  SKYN.png
+|   |   |   |-- [1.0K]  start.S
+|   |   |   |-- [4.0K]  патч1
+|   |   |   |   |-- [4.1K]  lvldemo.bin
+|   |   |   |   `-- [6.3K]  lvldemo.c
+|   |   |   |-- [4.0K]  патч2
+|   |   |   |   |-- [4.2K]  lvldemo.bin
+|   |   |   |   |-- [6.9K]  lvldemo.c
+|   |   |   |   |-- [ 27K]  png2bg.py
+|   |   |   |   |-- [ 55K]  siberian_esp32.ino
+|   |   |   |   `-- [2.1K]  Новый текстовый документ.txt
+|   |   |   `-- [320K]  Урок 1 уровень с нуля (2).pdf
+|   |   `-- [4.0K]  пример3
+|   |       |-- [ 289]  123
+|   |       |-- [ 565]  app.ld
+|   |       |-- [5.4K]  collectiA.png
+|   |       |-- [9.1K]  demo.png
+|   |       |-- [ 373]  HERO.H
+|   |       |-- [ 469]  hero_p.png
+|   |       |-- [ 270]  HERO.SPR
+|   |       |-- [ 933]  hy.png
+|   |       |-- [4.6K]  hy.xcf
+|   |       |-- [8.3K]  lvldemo.c
+|   |       |-- [ 828]  Makefile
+|   |       |-- [9.3K]  parlvl.bin
+|   |       |-- [ 16K]  parlvl.c
+|   |       |-- [ 27K]  png2bg.py
+|   |       |-- [ 29K]  png2spr.py
+|   |       |-- [ 34K]  png2tiles.py
+|   |       |-- [8.5K]  siberian_api.h
+|   |       |-- [ 20K]  sibgfx8.h
+|   |       |-- [ 14K]  sibsend.py
+|   |       |-- [2.2K]  SKYN.png
+|   |       |-- [2.4K]  SL1.MP8
+|   |       |-- [ 104]  SL1.TL8
+|   |       |-- [9.9K]  SL2.MP8
+|   |       |-- [1.4K]  SL2.TL8
+|   |       |-- [5.9K]  SLOI2.MP8
+|   |       |-- [ 21K]  SLOI2.TL8
+|   |       |-- [9.9K]  SLOT1.MP8
+|   |       |-- [1.4K]  SLOT1.TL8
+|   |       |-- [1.0K]  start.S
+|   |       `-- [4.0K]  патч3
+|   |           `-- [9.3K]  parlvl.bin
+|   `-- [4.0K]  Урок2 от Claude
+|       |-- [4.0K]  anim_demo
+|       |   |-- [4.6K]  animdemo.bin
+|       |   |-- [ 10K]  animdemo.c
+|       |   |-- [ 990]  HERO2.SPR
+|       |   |-- [ 420]  README.txt
+|       |   `-- [ 14K]  sibsend.py
+|       |-- [8.1K]  anim_demo.zip
+|       |-- [4.0K]  parlvl_anim
+|       |   |-- [1.8K]  GROUND.MP8
+|       |   |-- [1.0K]  GROUND.TL8
+|       |   |-- [ 990]  HERO2.SPR
+|       |   |-- [ 206]  HERO.SPR
+|       |   |-- [1.3K]  HILLS.MP8
+|       |   |-- [3.8K]  HILLS.TL8
+|       |   |-- [9.7K]  parlvl.bin
+|       |   |-- [ 634]  README.txt
+|       |   |-- [ 14K]  sibsend.py
+|       |   |-- [1.7K]  SKY.MP8
+|       |   `-- [ 680]  SKY.TL8
+|       |-- [ 10K]  parlvl_anim.zip
+|       |-- [ 29K]  png2bg.py
+|       |-- [4.0K]  дополнения
+|       |   |-- [4.0K]  fixes
+|       |   |   |-- [4.0K]  payload
+|       |   |   |   `-- [9.9K]  main.c
+|       |   |   |-- [ 474]  README.txt
+|       |   |   |-- [4.0K]  siberian_esp32
+|       |   |   |   |-- [ 41K]  gfx_engine.h
+|       |   |   |   `-- [ 55K]  siberian_esp32.ino
+|       |   |   `-- [4.0K]  tools
+|       |   |       |-- [3.0K]  mkplat.py
+|       |   |       `-- [ 32K]  png2bg.py
+|       |   |-- [ 45K]  fixes.zip
+|       |   |-- [4.0K]  parlvl_solid
+|       |   |   |-- [ 990]  HERO2.SPR
+|       |   |   |-- [1.3K]  HILLS.MP8
+|       |   |   |-- [3.8K]  HILLS.TL8
+|       |   |   |-- [ 12K]  parlvl.bin
+|       |   |   |-- [ 904]  PLAT.AT8
+|       |   |   |-- [1.8K]  PLAT.MP8
+|       |   |   |-- [ 104]  PLAT.TL8
+|       |   |   |-- [ 587]  README.txt
+|       |   |   |-- [ 14K]  sibsend.py
+|       |   |   |-- [1.7K]  SKY.MP8
+|       |   |   `-- [ 680]  SKY.TL8
+|       |   |-- [ 12K]  parlvl_solid.zip
+|       |   `-- [381K]  Урок 2 герой и анимация.pdf
+|       |-- [4.0K]  дополнения1
+|       |   |-- [4.0K]  parlvl_coins
+|       |   |   |-- [ 990]  HERO2.SPR
+|       |   |   |-- [1.3K]  HILLS.MP8
+|       |   |   |-- [3.8K]  HILLS.TL8
+|       |   |   |-- [ 12K]  parlvl.bin
+|       |   |   |-- [ 904]  PLAT.AT8
+|       |   |   |-- [1.8K]  PLAT.MP8
+|       |   |   |-- [ 136]  PLAT.TL8
+|       |   |   |-- [ 661]  README.txt
+|       |   |   |-- [ 14K]  sibsend.py
+|       |   |   |-- [1.7K]  SKY.MP8
+|       |   |   |-- [ 680]  SKY.TL8
+|       |   |   `-- [4.0K]  toolsV_new
+|       |   |       |-- [4.2K]  mkplat.py
+|       |   |       |-- [ 456]  PLAT_attr.png
+|       |   |       |-- [1.2K]  PLAT.png
+|       |   |       `-- [ 34K]  png2bg.py
+|       |   |-- [ 27K]  parlvl_coins.zip
+|       |   `-- [440K]  Урок 2 герой и анимация.pdf
+|       |-- [4.0K]  дополнения3_81126
+|       |   |-- [ 12K]  hero4.xcf
+|       |   |-- [4.0K]  parlvl_src
+|       |   |   |-- [ 565]  app.ld
+|       |   |   |-- [ 912]  Makefile
+|       |   |   |-- [ 29K]  parlvl.c
+|       |   |   |-- [8.5K]  siberian_api.h
+|       |   |   |-- [ 20K]  sibgfx8.h
+|       |   |   `-- [1.0K]  start.S
+|       |   |-- [ 21K]  parlvl_src.zip
+|       |   `-- [2.0K]  Без имени.xcf
+|       |-- [ 769]  Новый текстовый документ.txt
+|       |-- [4.0K]  патч1
+|       |   |-- [4.0K]  esp32_fix
+|       |   |   |-- [ 41K]  gfx_engine.h
+|       |   |   |-- [1.7K]  README.txt
+|       |   |   `-- [ 58K]  siberian_esp32.ino
+|       |   |-- [ 30K]  esp32_fix.zip
+|       |   `-- [454K]  Урок 2 герой и анимация.pdf
+|       |-- [4.0K]  пример1
+|       |   |-- [3.5K]  animdemo.bin
+|       |   |-- [ 10K]  animdemo.c
+|       |   |-- [ 565]  app.ld
+|       |   |-- [ 990]  HERO2.SPR
+|       |   |-- [ 786]  Makefile
+|       |   |-- [8.5K]  siberian_api.h
+|       |   |-- [ 20K]  sibgfx8.h
+|       |   |-- [ 14K]  sibsend.py
+|       |   |-- [1.0K]  start.S
+|       |   `-- [4.0K]  пример3
+|       |       |-- [ 289]  123
+|       |       |-- [ 565]  app.ld
+|       |       |-- [5.4K]  collectiA.png
+|       |       |-- [9.1K]  demo.png
+|       |       |-- [ 373]  HERO.H
+|       |       |-- [ 469]  hero_p.png
+|       |       |-- [ 270]  HERO.SPR
+|       |       |-- [ 933]  hy.png
+|       |       |-- [4.6K]  hy.xcf
+|       |       |-- [8.3K]  lvldemo.c
+|       |       |-- [ 828]  Makefile
+|       |       |-- [9.3K]  parlvl.bin
+|       |       |-- [ 16K]  parlvl.c
+|       |       |-- [ 27K]  png2bg.py
+|       |       |-- [ 29K]  png2spr.py
+|       |       |-- [ 34K]  png2tiles.py
+|       |       |-- [8.5K]  siberian_api.h
+|       |       |-- [ 20K]  sibgfx8.h
+|       |       |-- [ 14K]  sibsend.py
+|       |       |-- [2.2K]  SKYN.png
+|       |       |-- [2.4K]  SL1.MP8
+|       |       |-- [ 104]  SL1.TL8
+|       |       |-- [9.9K]  SL2.MP8
+|       |       |-- [1.4K]  SL2.TL8
+|       |       |-- [5.9K]  SLOI2.MP8
+|       |       |-- [ 21K]  SLOI2.TL8
+|       |       |-- [9.9K]  SLOT1.MP8
+|       |       |-- [1.4K]  SLOT1.TL8
+|       |       |-- [1.0K]  start.S
+|       |       `-- [4.0K]  патч3
+|       |           `-- [9.3K]  parlvl.bin
+|       |-- [4.0K]  пример2
+|       |   |-- [ 705]  123
+|       |   |-- [ 738]  45.png
+|       |   |-- [ 404]  GRN.AT8
+|       |   |-- [ 508]  GRNAT.AT8
+|       |   |-- [1008]  GRNAT.MP8
+|       |   |-- [ 616]  GRNAT.TL8
+|       |   |-- [ 800]  GRN.MP8
+|       |   |-- [5.3K]  grn.png
+|       |   |-- [ 456]  GRN.TL8
+|       |   |-- [3.1K]  grn.xcf
+|       |   |-- [ 446]  HERO3.H
+|       |   |-- [ 530]  HERO3.SPR
+|       |   |-- [ 646]  HERO4.H
+|       |   |-- [2.2K]  hero4.png
+|       |   |-- [ 670]  HERO4.SPR
+|       |   |-- [1.4K]  hers3.png
+|       |   |-- [1.3K]  HILLS.MP8
+|       |   |-- [1.5K]  hills.png
+|       |   |-- [3.8K]  HILLS.TL8
+|       |   |-- [ 11K]  h.xcf
+|       |   |-- [ 708]  kj1.png
+|       |   |-- [ 496]  kj.png
+|       |   |-- [3.0K]  mkhero.py
+|       |   |-- [3.0K]  mkplat.py
+|       |   |-- [ 11K]  parlvl.bin
+|       |   |-- [ 29K]  parlvl.c
+|       |   |-- [ 32K]  png2bg.py
+|       |   |-- [ 29K]  png2spr.py
+|       |   |-- [ 34K]  png2tiles.py
+|       |   |-- [ 20K]  sibgfx8.h
+|       |   |-- [ 14K]  sibsend.py
+|       |   |-- [9.9K]  SKV.MP8
+|       |   |-- [2.2K]  SKv.png
+|       |   |-- [1.4K]  SKV.TL8
+|       |   |-- [2.5K]  SKYS.MP8
+|       |   |-- [ 680]  SKYS.TL8
+|       |   `-- [4.0K]  Новая папка
+|       |       |-- [ 565]  app.ld
+|       |       |-- [ 773]  Makefile
+|       |       |-- [2.2K]  sibc.h
+|       |       |-- [8.5K]  siberian_api.h
+|       |       |-- [ 14K]  sibsend.py
+|       |       |-- [1.0K]  start.S
+|       |       |-- [  64]  t01hel.bin
+|       |       `-- [ 235]  t01hel.c
+|       |-- [286K]  Урок 2 герой и анимация.pdf
+|       |-- [4.0K]  Урок3 от Claude
+|       |   |-- [1.5K]  12
+|       |   |-- [4.0K]  121126
+|       |   |   |-- [1.5K]  12
+|       |   |   |-- [ 29K]  parlvl.c
+|       |   |   |-- [7.3K]  Новый текстовый документ (2).txt
+|       |   |   `-- [ 511]  Новый текстовый документ.txt
+|       |   |-- [ 29K]  parlvl.c
+|       |   |-- [4.0K]  дополнения3_81126
+|       |   |   |-- [ 21K]  parlvl_src.zip
+|       |   |   |-- [405K]  Tab 1.pdf
+|       |   |   `-- [542K]  Урок 2 герой и анимация.pdf
+|       |   `-- [1.5M]  Урок 3 разбор кода PARLVL и библиотек.pdf
+|       `-- [4.0K]  Урок4 от Claude
+|           |-- [4.0K]  starship_v2
+|           |   |-- [4.0K]  apps
+|           |   |   |-- [ 565]  app.ld
+|           |   |   |-- [ 785]  Makefile
+|           |   |   |-- [8.5K]  siberian_api.h
+|           |   |   |-- [ 20K]  sibgfx8.h
+|           |   |   |-- [ 14K]  sibsend.py
+|           |   |   |-- [ 13K]  starshot.bin
+|           |   |   |-- [ 32K]  starshot.c
+|           |   |   |-- [1.0K]  start.S
+|           |   |   |-- [ 406]  STBONUS.SPR
+|           |   |   |-- [2.0K]  STBOOM.SPR
+|           |   |   |-- [2.0K]  STBOSS.SPR
+|           |   |   |-- [  78]  STBUL.SPR
+|           |   |   |-- [ 406]  STFLAME.SPR
+|           |   |   |-- [2.0K]  STPLAN.SPR
+|           |   |   |-- [6.1K]  STROCK.SPR
+|           |   |   |-- [1.6K]  STROCKS.SPR
+|           |   |   |-- [ 270]  STSHIP.SPR
+|           |   |   `-- [ 526]  STSHLD.SPR
+|           |   |-- [ 407]  README.txt
+|           |   |-- [4.0K]  spr
+|           |   |   |-- [ 406]  STBONUS.SPR
+|           |   |   |-- [2.0K]  STBOOM.SPR
+|           |   |   |-- [2.0K]  STBOSS.SPR
+|           |   |   |-- [  78]  STBUL.SPR
+|           |   |   |-- [ 406]  STFLAME.SPR
+|           |   |   |-- [2.0K]  STPLAN.SPR
+|           |   |   |-- [6.1K]  STROCK.SPR
+|           |   |   |-- [1.6K]  STROCKS.SPR
+|           |   |   |-- [ 270]  STSHIP.SPR
+|           |   |   `-- [ 526]  STSHLD.SPR
+|           |   |-- [4.0K]  tests
+|           |   |   |-- [ 712]  build_host_starshot.sh
+|           |   |   |-- [ 14K]  host_starshot.cpp
+|           |   |   |-- [  78]  ss_bufs.c
+|           |   |   `-- [  35]  ss_decl.h
+|           |   |-- [4.0K]  tools
+|           |   |   `-- [ 12K]  mkstar.py
+|           |   `-- [4.0K]  патч1
+|           |       |-- [ 28K]  starship_v2.zip
+|           |       `-- [ 32K]  starshot.c
+|           |-- [ 28K]  starship_v2.zip
+|           `-- [475K]  Урок 4 враги, стрельба, попадания и эффекты (на примере STARSHOT).pdf
+|-- [4.0K]  kernel
+|   |-- [4.0K]  include
+|   |   |-- [ 978]  console.h
+|   |   |-- [1.5K]  fat32.h
+|   |   `-- [8.5K]  siberian_api.h
+|   `-- [4.0K]  src
+|       |-- [2.4K]  console.c
+|       |-- [ 19K]  fat32.c
+|       |-- [2.9K]  gfx.c
+|       |-- [ 20K]  main.c
+|       `-- [5.0K]  sdwrite.c
+|-- [4.0K]  payload
+|   |-- [ 16K]  BOOT.BIN
+|   |-- [9.7K]  files.c
+|   |-- [1.1K]  files.h
+|   |-- [ 18K]  games.c
+|   |-- [ 706]  games.h
+|   |-- [ 339]  link.ld
+|   |-- [ 10K]  main.c
+|   |-- [ 730]  Makefile
+|   |-- [ 23K]  payload.elf
+|   |-- [8.5K]  sib_api.h
+|   |-- [8.5K]  siberian_api.h
+|   |-- [ 14K]  sibsend.py
+|   `-- [1.1K]  start.S
+|-- [4.0K]  samples
+|   |-- [4.0K]  anim
+|   |   |-- [4.4K]  anim_sheet.png
+|   |   |-- [1.8K]  flash_crop.png
+|   |   |-- [ 648]  HERO2.H
+|   |   |-- [ 872]  hero2_prev.png
+|   |   |-- [ 990]  HERO2.SPR
+|   |   `-- [ 440]  HEROSH.png
+|   |-- [4.0K]  bg
+|   |   |-- [ 344]  GRASS.MP8
+|   |   |-- [3.6K]  GRASS_preview.png
+|   |   |-- [4.9K]  GRASS.TL8
+|   |   |-- [1.2K]  SKY.MP8
+|   |   |-- [ 754]  SKY.png
+|   |   |-- [1.3K]  SKY_prev.png
+|   |   |-- [ 680]  SKY.TL8
+|   |   |-- [ 13K]  WORLD.MP8
+|   |   |-- [ 57K]  WORLD_preview.png
+|   |   `-- [ 31K]  WORLD.TL8
+|   |-- [1.3K]  demo_attr.png
+|   |-- [5.9K]  DEMO.MAP
+|   |-- [9.1K]  demo.png
+|   |-- [ 10K]  demo_preview.png
+|   |-- [7.0K]  DEMO.TIL
+|   |-- [ 142]  FRUIT16.SPR
+|   |-- [ 566]  fruit24_preview.png
+|   |-- [ 302]  FRUIT24.SPR
+|   |-- [  46]  FRUIT8.SPR
+|   |-- [1.1M]  fruit_rgba.png
+|   |-- [ 142]  GHOST16.SPR
+|   |-- [ 302]  GHOST24.SPR
+|   |-- [ 585]  ghost32_preview.png
+|   |-- [ 526]  GHOST32.SPR
+|   |-- [267K]  ghost_lasso.png
+|   |-- [4.5K]  make_demo.py
+|   |-- [ 327]  palette.png
+|   `-- [4.0K]  par
+|       |-- [225K]  bg_0.ppm
+|       |-- [225K]  bg_1.ppm
+|       |-- [225K]  bg_2.ppm
+|       |-- [225K]  bg_3.ppm
+|       |-- [225K]  bg_4.ppm
+|       |-- [225K]  bg_5.ppm
+|       |-- [1.8K]  GROUND.MP8
+|       |-- [ 598]  ground.png
+|       |-- [1.0K]  GROUND.TL8
+|       |-- [  85]  hero14.png
+|       |-- [ 206]  HERO.SPR
+|       |-- [1.3K]  HILLS.MP8
+|       |-- [1.5K]  hills.png
+|       |-- [3.8K]  HILLS.TL8
+|       |-- [6.8K]  par_sheet.png
+|       |-- [1.7K]  SKY.MP8
+|       |-- [ 891]  SKY.png
+|       `-- [ 680]  SKY.TL8
+|-- [4.0K]  SD_card
+|   |-- [ 16K]  BOOT.BIN
+|   |-- [ 554]  CAR.SPR
+|   |-- [ 264]  CAR.TL8
+|   |-- [ 40K]  CC.BIN
+|   |-- [ 12K]  EDIT.BIN
+|   |-- [4.1M]  HE.PNG
+|   |-- [ 31K]  HEX.BIN
+|   |-- [ 17K]  HEX.C
+|   |-- [ 40K]  IMGVIEW.BIN
+|   |-- [7.5K]  IMGVIEW.C
+|   |-- [9.2K]  KNB.BIN
+|   |-- [2.3K]  KNB.C
+|   |-- [ 48K]  MAPED.BIN
+|   |-- [ 11K]  MAPED.C
+|   |-- [ 14K]  PATH.BIN
+|   |-- [3.3K]  PATH.C
+|   |-- [ 53K]  PNG2SIB.BIN
+|   |-- [ 11K]  PNG2SIB.C
+|   |-- [6.9K]  QUEST.BIN
+|   |-- [  40]  QUEST.SAV
+|   |-- [ 49K]  RACE.BIN
+|   |-- [ 10K]  RACE.C
+|   |-- [5.0K]  RX.BIN
+|   |-- [8.5K]  SIB_API.H
+|   |-- [2.2K]  sibc.h
+|   |-- [ 20K]  SIBGFX8C.H
+|   |-- [ 56K]  SPRITED.BIN
+|   |-- [ 12K]  SPRITED.C
+|   |-- [ 516]  stars.bin
+|   |-- [ 13K]  STARSHOT.BIN
+|   |-- [ 406]  STBONUS.SPR
+|   |-- [2.0K]  STBOOM.SPR
+|   |-- [2.0K]  STBOSS.SPR
+|   |-- [  78]  STBUL.SPR
+|   |-- [ 406]  STFLAME.SPR
+|   |-- [2.0K]  STPLAN.SPR
+|   |-- [2.7K]  STR.H
+|   |-- [6.1K]  STROCK.SPR
+|   |-- [1.6K]  STROCKS.SPR
+|   |-- [ 270]  STSHIP.SPR
+|   |-- [ 526]  STSHLD.SPR
+|   |-- [ 28K]  SYSBENCH.BIN
+|   |-- [  96]  TEST.PNG
+|   |-- [1.9K]  TICTAC2.C
+|   |-- [ 11K]  TICTAC.BIN
+|   |-- [1.9K]  TICTAC.C
+|   |-- [2.7K]  TRACKS.AT8
+|   |-- [5.4K]  TRACKS.MP8
+|   |-- [ 298]  TRACK.SPR
+|   |-- [ 264]  TRACK.TL8
+|   |-- [4.7K]  TYPE.H
+|   |-- [225K]  ZAM.BMP
+|   |-- [2.0K]  ZAM.MP8
+|   |-- [138K]  ZAM.PNG
+|   |-- [4.0K]  ZAM.SPR
+|   `-- [ 27K]  ZAM.TL8
+|-- [4.0K]  tools
+|   |-- [4.7K]  CHEATSHEET.txt
+|   |-- [4.7K]  FORMULAS.txt
+|   |-- [3.0K]  mkhero.py
+|   |-- [3.0K]  mkplat.py
+|   |-- [6.8K]  mksky.py
+|   |-- [ 32K]  png2bg.py
+|   |-- [ 29K]  png2spr.py
+|   |-- [ 34K]  png2tiles.py
+|   `-- [ 14K]  sibsend.py
+`-- [   0]  tree.txt
+
+62 directories, 634 files

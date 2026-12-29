@@ -1,0 +1,5 @@
+python3 png2bg.py SKYN.png EXS1 --canvas 1008x320 --valign bottom
+python3 png2spr.py collectiA.png HERO --fit 32x16 --bgauto 40 --dither fs --preview hero_p.png -header
+python3 sibsend.py auto parlvl.bin SLOT1.TL8 SLOT1.MP8 SLOI2.TL8 SLOI2.MP8
+python3 sibsend.py auto SLOT1.TL8 SLOT1.MP8
+

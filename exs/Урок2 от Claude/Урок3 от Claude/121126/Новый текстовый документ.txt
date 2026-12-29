@@ -1,0 +1,9 @@
+if (on_ground) jumps_left = 2;
+if (jump && jumps_left > 0) { vy8 = JUMP_V; on_ground = 0; jumps_left--; }
+
+int held_j = 0;                       // рядом с held_l
+...
+if ((key & 0x7F) == SIB_KEY_UP || (key & 0x7F) == ' ') held_j = 0;      // при отпускании, jump не трогать
+if (key == SIB_KEY_UP || key == ' ') { jump = 1; held_j = 1; }          // при нажатии
+...
+if (!held_j && vy8 < -16) vy8 = -16;  // после строки с прыжком, до vy8 += GRAV

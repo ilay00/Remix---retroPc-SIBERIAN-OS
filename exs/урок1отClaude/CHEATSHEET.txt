@@ -1,0 +1,37 @@
+SIBERIAN OS v3 - ПАМЯТКА НА ОДНУ СТРАНИЦУ: картинка -> тайлы/спрайты -> плата
+=============================================================================
+Нужно:  pip install pillow numpy      Имя результата: до 8 символов (карта 8.3).  Экран: 38x30 клеток = 304x240 точек, 16 цветов C64.
+
+1) ФОН (картинка -> тайлы 8x8 + карта)                    png2bg.py  (v8, до 1020 тайлов)   [старый png2tiles.py - v7, до 224 тайлов, без дизеринга]
+   python3 png2bg.py  moon.png  NAME --width 304 --dither bayer SKY.TL8  SKY.MP8 (+ предпросмотр на чёрном x2)
+   размер:   --width W | --height H | --fit WxH | --scale S          бюджет:  --merge N (не больше N тайлов, редкие сливаются)  --first F (с какого номера)
+   цвет:     --dither none|bayer|fs   (bayer - мало разных тайлов, лучший для фото; none - для рисунка уже в палитре C64; fs - красиво, но тайлов много)
+             --dither-strength 40 (узор bayer)   --gamma 1.4..2 (ночные сцены не уходят в чёрный)   --lumw 0.7 (цвет важнее яркости: тёмная зелень не серая)
+             --palset 0|1|2 (яркий / Pepto / Colodore)   --sat --contrast --hue   --black bg|dark   --key RRGGBB   --bgauto 40 (убрать однотонный фон)
+   Трава/листва:  --lumw 0.7 --dither bayer --dither-strength 60.      Ночь:  --gamma 1.6 --dither bayer.      Смотри в конце вывода число тайлов.
+   Несколько картинок в одном уровне: у каждой свой диапазон --first (sky 1, trees 101, ...).
+
+2) СПРАЙТЫ (персонаж, снаряд; до 32x32 точек)             png2spr.py
+   python3 png2spr.py hero.png HERO --fit 16x32 --bgauto 40 --dither fs --preview h.png --header     -> HERO.SPR (+ HERO.H с номерами тайлов)
+   лист кадров:  --cell 16x32 (режет лист на кадры)   --crop (обрезать пустое)   --lasso (вырезать контур)   --skip-empty   --first F
+
+3) НА ПЛАТУ                                               sibsend.py   (по USB-кабелю ESP32, SD-карту доставать не нужно; pip install pyserial)
+   на плате в оболочке:   RX 500000                               (скорость как у --baud; просто RX = 115200)
+   на компьютере:         python3 sibsend.py COM5 NAME.TL8 NAME.MP8 HERO.SPR bgview.bin --baud 500000     (Linux: /dev/ttyUSB0; auto = порт найти самому)
+   Закрой монитор порта Arduino IDE. Имена файлов 8.3 (до 8 букв). Лучше сначала запустить скрипт, потом RX на плате. Во время передачи экран замирает.
+
+4) НА ПЛАТЕ (оболочка Siberian OS)
+   BGVIEW NAME    просмотр фона: стрелки - камера, F - скорость 2/8, 1..5 - скорость линка, ESC - выход
+   SPRVIEW HERO   просмотр спрайтов            TILES / TVIEW - старый v7        PARALLAX - демо полос параллакса     SPRDEMO - демо спрайтов
+
+5) В СВОЕЙ ПРОГРАММЕ (apps/sibgfx8.h)
+   sg8_open(); sg8_split(1);                              сначала режим тайлов, 1 строка шапки не едет
+   sg8_load_til("NAME.TL8", buf, size, &first);           все тайлы фона на ESP32 (страницы сами)
+   map = sg8_load_map("NAME.MP8", buf2, size2, &w, &h);   карта u16: страница*256 + номер, 0 = пусто
+   sg8_row16(c, r, map + y*w + x, n);  sg8_col16(...)     рисовать кусок карты (страницы сами)
+   sg8_scroll_px(-dx, -dy); потом дорисовать столбец/строку  (см. apps/bgview.c - готовая заготовка)
+   sg8_load_spr("HERO.SPR", buf, size, &spr);  sg8_spr(id, x, y, spr.f[k].tile, SG8_VISIBLE, w, h, 0);
+   sg8_band(id, r0, r1); sg8_bscroll(id, dx)              параллакс (apps/parallax.c)
+   Шапку (текст) обновляй раз в секунду: текст на ESP32 дорогой, иначе FPS падает (34 вместо 47-50).
+
+Типичные ошибки:  "тайлов больше 1020" -> --merge N или --dither bayer;  "больше 224" -> старая TILES не покажет, нужен BGVIEW;  серый вместо зелёного -> --lumw 0.7.

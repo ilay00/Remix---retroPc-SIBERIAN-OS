@@ -1,0 +1,20 @@
+python3 png2bg.py hills.png hills --canvas 795 × 40 --valign bottom --first 0
+python3 png2spr.py collectiA.png HERO --fit 32x16 --bgauto 40 --dither fs --preview hero_p.png -header
+python3 sibsend.py auto parlvl.bin SLOT1.TL8 SLOT1.MP8 SLOI2.TL8 SLOI2.MP8
+python3 sibsend.py auto SLOT1.TL8 SLOT1.MP8
+python3 png2bg.py hills.png hills --first 70
+python3 mkplat.py hers3.png
+python3 mkhero.py hers3.png
+python3 png2spr.py hers3.png  HERO3 --cell 8x16 --frame 8x10 --header --preview
+
+
+
+python3 sibsend.py auto SKV.TL8 SKV.MP8
+GRNAT.AT8 GRN.TL8 GRN.MP8 HILLS.TL8 HILLS.MP8 parlvl.bin
+SKV.TL8 SKV.MP8
+
+
+HILLS.TL8 HILLS.MP8 HERO4.SPR GRN.TL8 GRN.MP8
+
+
+python3 png2bg.py grn.png grn --first 1 --solid-nonblank
